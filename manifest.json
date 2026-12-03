@@ -1,0 +1,21 @@
+
+{
+  "id": "./",
+  "name": "Conflict Tech 2.0",
+  "short_name": "Conflict Tech",
+  "description": "International conflict and information accessibility project",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#14243b",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
